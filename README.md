@@ -28,3 +28,12 @@ It provisions infrastructure, configures servers, deploys a sample web app, and 
 ---
 
 ## 📂 Project Structure
+
+
+## Resources Used
+
+In this project, I provisioned an **AWS EC2 instance** using Terraform.  
+For detailed options and parameters, refer to the official Terraform AWS provider docs:
+
+👉 [Terraform AWS Instance Resource](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/instance.html)
+
